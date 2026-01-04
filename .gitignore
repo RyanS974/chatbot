@@ -1,0 +1,4 @@
+.DS_Store
+*.*~
+.qc_files
+__pychache__
